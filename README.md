@@ -1,6 +1,6 @@
 # Hi 👋, I'm Manan Choudhary
 
-🎓 B.Tech CSE Graduate
+🎓 B.Tech CSE Graduate 2026
 
 💻 Full Stack Web Developer
 
@@ -16,6 +16,11 @@
 - MongoDB
 - Git
 - GitHub
+- cpp
+- c
+- backend development
+- pyton
+- pytorch
 
 ## 🌱 Currently Learning
 
@@ -24,7 +29,7 @@
 - Data Structures & Algorithms
 
 ## 📌 Featured Projects
-
+-    scrapit app 
 - 🔐 Password Generator
 - 🚗 Smart Parking System
 - 🏥 Hospital Management System
@@ -32,6 +37,6 @@
 
 ## 📫 Contact
 
-- Email: your@email.com
-- LinkedIn: https://linkedin.com/in/your-profile
-- Portfolio: https://your-portfolio.vercel.app
+- Email: mkumar120604@gmail.com
+- LinkedIn: https://linkedin.com/in/your-profile](https://www.linkedin.com/in/manan-choudhary-156b5b289/
+
