@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Manan Choudhary
 
-<!--
-**choudharymanan/choudharymanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Graduate
 
-Here are some ideas to get you started:
+💻 Full Stack Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Tailwind CSS
+- Node.js
+- Express.js
+- MongoDB
+- Git
+- GitHub
+
+## 🌱 Currently Learning
+
+- Advanced React
+- Backend Development
+- Data Structures & Algorithms
+
+## 📌 Featured Projects
+
+- 🔐 Password Generator
+- 🚗 Smart Parking System
+- 🏥 Hospital Management System
+- 🩸 Anemia Detection Using CNN
+
+## 📫 Contact
+
+- Email: your@email.com
+- LinkedIn: https://linkedin.com/in/your-profile
+- Portfolio: https://your-portfolio.vercel.app
